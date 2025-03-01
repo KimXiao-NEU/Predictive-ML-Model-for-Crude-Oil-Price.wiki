@@ -10,6 +10,8 @@
 
 - In the previous year, find relationships between price fluctuations and major events.
 
+02-28-2025: The U.S. government is changing its stance to support Russia in the Ukraine war, which could lead to fewer restrictions on Russia’s oil exports. This might result in too much oil in the market, especially since OPEC+ is planning to slowly increase production over the next 18 months, starting in April, while other countries are also producing more oil.
+
 ##### Conner's work
 
 - Look into **policies** on domestic oil production & energy landscape.
