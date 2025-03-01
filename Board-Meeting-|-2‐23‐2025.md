@@ -1,7 +1,7 @@
 ### What moves oil prices?
 
 ---
-
+[WTI price - Research Notes]
 ##### Kim's work
 
 - Look into WTI (**West Texas Intermediate**).
